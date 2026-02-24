@@ -245,5 +245,3 @@ pdfplumber
 **Daksh Rajoriya**  
 B.Tech Computer Science Engineering  
 Indian Institute of Information Technology, Una
-
-[GitHub](https://github.com/your-username) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/your-profile) &nbsp;·&nbsp;
