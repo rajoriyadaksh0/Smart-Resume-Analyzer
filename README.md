@@ -152,7 +152,7 @@ Then open [http://localhost:8000](http://localhost:8000) in your browser.
 Once the agent is running, send a single message with your resume path and target job:
 
 ```
-Analyze my resume at C:\Users\daksh\Downloads\MyResume.pdf for a penetration testing role
+Analyze my resume at C:\Users\Temp\Downloads\MyResume.pdf for a penetration testing role
 ```
 
 The agent handles everything from there. No follow-up prompts needed. When complete, you will see a summary in the terminal and a full report saved to the `output/` directory.
@@ -246,4 +246,4 @@ pdfplumber
 B.Tech Computer Science Engineering  
 Indian Institute of Information Technology, Una
 
-[GitHub](https://github.com/your-username) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/your-profile) &nbsp;·&nbsp; [HackTheBox](https://app.hackthebox.com/profile/your-id)
+[GitHub](https://github.com/your-username) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/your-profile) &nbsp;·&nbsp;
